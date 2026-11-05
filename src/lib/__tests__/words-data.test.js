@@ -45,8 +45,10 @@ describe('public/data/words.json integrity', () => {
 
     const step2Ch1 = step2.filter(w => w.chapter === 1);
     const step2Ch2 = step2.filter(w => w.chapter === 2);
+    const step2Ch3 = step2.filter(w => w.chapter === 3);
     expect(step2Ch1.length).toBeGreaterThanOrEqual(68);
     expect(step2Ch2.length).toBeGreaterThanOrEqual(59);
+    expect(step2Ch3.length).toBeGreaterThanOrEqual(16);
   });
 
   it('47개 반의어 데이터가 온전히 보존되어 있다', () => {
