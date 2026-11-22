@@ -1,5 +1,5 @@
 {
-  "lastId": 1153,
+  "lastId": 1185,
   "words": [
     {
       "word": "多い",
@@ -9215,7 +9215,7 @@
       "step": 2
     },
     {
-      "word": "こうはい",
+      "word": "後輩",
       "reading": "こうはい",
       "meaning": "후배",
       "pos": "명사",
@@ -9382,7 +9382,7 @@
       "potentialAllowed": false
     },
     {
-      "word": "はんぶん",
+      "word": "半分",
       "reading": "はんぶん",
       "meaning": "반, 절반",
       "pos": "명사",
@@ -12291,7 +12291,7 @@
       "id": 1063
     },
     {
-      "word": "てつだう",
+      "word": "手伝う",
       "reading": "てつだう",
       "meaning": "도와주다",
       "pos": "동사",
@@ -12307,7 +12307,7 @@
     {
       "word": "遅い",
       "reading": "おそい",
-      "meaning": "늦다",
+      "meaning": "늦다, 늦은, 느리다",
       "pos": "い형용사",
       "step": 2,
       "chapter": 2,
@@ -12332,7 +12332,7 @@
     {
       "word": "止まる",
       "reading": "とまる",
-      "meaning": "멈추다",
+      "meaning": "멈추다, 서다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12491,7 +12491,7 @@
     {
       "word": "休む",
       "reading": "やすむ",
-      "meaning": "쉬다",
+      "meaning": "쉬다, 결석하다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12533,7 +12533,7 @@
     {
       "word": "払う",
       "reading": "はらう",
-      "meaning": "지불하다",
+      "meaning": "지불하다, 떨치다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12575,7 +12575,7 @@
     {
       "word": "直す",
       "reading": "なおす",
-      "meaning": "고치다",
+      "meaning": "고치다, 바로잡다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12603,7 +12603,7 @@
     {
       "word": "生きる",
       "reading": "いきる",
-      "meaning": "살다",
+      "meaning": "살다, 생존하다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12631,7 +12631,7 @@
     {
       "word": "建てる",
       "reading": "たてる",
-      "meaning": "짓다",
+      "meaning": "세우다, 짓다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12659,7 +12659,7 @@
     {
       "word": "閉める",
       "reading": "しめる",
-      "meaning": "닫다",
+      "meaning": "닫다, 잠그다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12788,7 +12788,7 @@
       "potentialAllowed": false
     },
     {
-      "word": "たいくつ",
+      "word": "退屈",
       "reading": "たいくつ",
       "meaning": "재미없다(지루하다)",
       "pos": "な형용사",
@@ -12849,18 +12849,7 @@
       "id": 1114
     },
     {
-      "word": "おそい",
-      "reading": "おそい",
-      "meaning": "늦은,늦다,느리다",
-      "pos": "い형용사",
-      "step": 2,
-      "chapter": 2,
-      "textbook": "일본어수업",
-      "createdAt": "2026-10-07",
-      "id": 1115
-    },
-    {
-      "word": "つかれた",
+      "word": "疲れた",
       "reading": "つかれた",
       "meaning": "지쳤다,피곤하다(과거형을 현재형으로 쓴다)",
       "pos": "동사",
@@ -12874,7 +12863,7 @@
       "id": 1116
     },
     {
-      "word": "さいごに",
+      "word": "最後に",
       "reading": "さいごに",
       "meaning": "마지막에, 마지막으로",
       "pos": "부사",
@@ -12885,7 +12874,7 @@
       "id": 1117
     },
     {
-      "word": "さいしょに",
+      "word": "最初に",
       "reading": "さいしょに",
       "meaning": "처음에, 처음으로",
       "pos": "부사",
@@ -12948,7 +12937,7 @@
     {
       "word": "答える",
       "reading": "こたえる",
-      "meaning": "대답하다",
+      "meaning": "대답하다, 응답하다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12962,7 +12951,7 @@
     {
       "word": "気を付ける",
       "reading": "きをつける",
-      "meaning": "조심하다",
+      "meaning": "주의하다, 조심하다",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -12999,21 +12988,7 @@
       "potentialAllowed": true
     },
     {
-      "word": "かす",
-      "reading": "かす",
-      "meaning": "빌려주다",
-      "pos": "동사",
-      "step": 2,
-      "chapter": 2,
-      "textbook": "일본어수업",
-      "createdAt": "2026-10-28",
-      "id": 1127,
-      "verbGroup": 1,
-      "isDictionaryForm": true,
-      "potentialAllowed": true
-    },
-    {
-      "word": "かりる",
+      "word": "借りる",
       "reading": "かりる",
       "meaning": "빌리다",
       "pos": "동사",
@@ -13065,7 +13040,7 @@
     {
       "word": "一回",
       "reading": "いっかい",
-      "meaning": "한번 더",
+      "meaning": "한 번 (1회)",
       "pos": "명사",
       "step": 2,
       "chapter": 2,
@@ -13088,8 +13063,8 @@
       "potentialAllowed": true
     },
     {
-      "word": "モー いっかい",
-      "reading": "もう いっかい",
+      "word": "もう一回",
+      "reading": "もういっかい",
       "meaning": "한 번 더",
       "pos": "부사",
       "step": 2,
@@ -13099,8 +13074,8 @@
       "id": 1134
     },
     {
-      "word": "モー いちど",
-      "reading": "もう いちど",
+      "word": "もう一度",
+      "reading": "もういちど",
       "meaning": "한 번 더",
       "pos": "부사",
       "step": 2,
@@ -13110,23 +13085,9 @@
       "id": 1135
     },
     {
-      "word": "きを つける",
-      "reading": "きを つける",
-      "meaning": "조심하다",
-      "pos": "동사",
-      "step": 2,
-      "chapter": 2,
-      "textbook": "일본어수업",
-      "createdAt": "2026-11-04",
-      "id": 1136,
-      "verbGroup": 2,
-      "isDictionaryForm": true,
-      "potentialAllowed": true
-    },
-    {
-      "word": "とめる",
+      "word": "止める",
       "reading": "とめる",
-      "meaning": "멈추다",
+      "meaning": "멈추게 하다, 세우다, 주차하다(타동사)",
       "pos": "동사",
       "step": 2,
       "chapter": 3,
@@ -13138,9 +13099,9 @@
       "potentialAllowed": true
     },
     {
-      "word": "とまる",
+      "word": "止まる",
       "reading": "とまる",
-      "meaning": "멈추다",
+      "meaning": "멈추다(자동사)",
       "pos": "동사",
       "step": 2,
       "chapter": 3,
@@ -13185,7 +13146,7 @@
       "id": 1141
     },
     {
-      "word": "きる",
+      "word": "着る",
       "reading": "きる",
       "meaning": "(상의를) 입다",
       "pos": "동사",
@@ -13199,7 +13160,7 @@
       "potentialAllowed": true
     },
     {
-      "word": "はく",
+      "word": "履く",
       "reading": "はく",
       "meaning": "(하의를) 입다",
       "pos": "동사",
@@ -13213,7 +13174,7 @@
       "potentialAllowed": true
     },
     {
-      "word": "はく",
+      "word": "履く",
       "reading": "はく",
       "meaning": "(신발을) 신다",
       "pos": "동사",
@@ -13296,7 +13257,7 @@
       "id": 1150
     },
     {
-      "word": "やすむ",
+      "word": "休む",
       "reading": "やすむ",
       "meaning": "쉬다 (완전히 끝나고 쉬는 느낌)",
       "pos": "동사",
@@ -13331,6 +13292,379 @@
       "createdAt": "2026-10-28",
       "id": 1153,
       "verbGroup": 1,
+      "isDictionaryForm": true,
+      "potentialAllowed": true
+    },
+    {
+      "word": "出かける",
+      "reading": "でかける",
+      "meaning": "외출하다, 나가다",
+      "pos": "동사",
+      "step": 2,
+      "chapter": 2,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1154,
+      "verbGroup": 2,
+      "isDictionaryForm": true,
+      "potentialAllowed": true
+    },
+    {
+      "word": "空港",
+      "reading": "くうこう",
+      "meaning": "공항",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 2,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1155
+    },
+    {
+      "word": "雑誌",
+      "reading": "ざっし",
+      "meaning": "잡지",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 2,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1156
+    },
+    {
+      "word": "地下鉄",
+      "reading": "ちかてつ",
+      "meaning": "지하철",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 2,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1157
+    },
+    {
+      "word": "パジャマ",
+      "reading": "パジャマ",
+      "meaning": "파자마, 잠옷",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 2,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1158
+    },
+    {
+      "word": "帽子",
+      "reading": "ぼうし",
+      "meaning": "모자",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 2,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1159
+    },
+    {
+      "word": "鶏肉",
+      "reading": "とりにく",
+      "meaning": "닭고기",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1160
+    },
+    {
+      "word": "早速",
+      "reading": "さっそく",
+      "meaning": "당장, 바로",
+      "pos": "부사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1161
+    },
+    {
+      "word": "まず",
+      "reading": "まず",
+      "meaning": "우선",
+      "pos": "부사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1162
+    },
+    {
+      "word": "塩",
+      "reading": "しお",
+      "meaning": "소금",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1163
+    },
+    {
+      "word": "もう",
+      "reading": "もう",
+      "meaning": "더, 이미, 벌써",
+      "pos": "부사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1164
+    },
+    {
+      "word": "すみませんが",
+      "reading": "すみませんが",
+      "meaning": "죄송하지만, 미안하지만",
+      "pos": "접속사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1165
+    },
+    {
+      "word": "入る",
+      "reading": "はいる",
+      "meaning": "들어가다",
+      "pos": "동사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1166,
+      "verbGroup": 1,
+      "isDictionaryForm": true,
+      "potentialAllowed": true
+    },
+    {
+      "word": "入れる",
+      "reading": "いれる",
+      "meaning": "넣다",
+      "pos": "동사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1167,
+      "verbGroup": 2,
+      "isDictionaryForm": true,
+      "potentialAllowed": true
+    },
+    {
+      "word": "卵",
+      "reading": "たまご",
+      "meaning": "계란",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1168
+    },
+    {
+      "word": "大きく",
+      "reading": "おおきく",
+      "meaning": "크게",
+      "pos": "부사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1169
+    },
+    {
+      "word": "切って",
+      "reading": "きって",
+      "meaning": "잘라서",
+      "pos": "동사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1170,
+      "verbGroup": null,
+      "isDictionaryForm": false,
+      "potentialAllowed": false
+    },
+    {
+      "word": "美味しく",
+      "reading": "おいしく",
+      "meaning": "맛있게",
+      "pos": "부사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1171
+    },
+    {
+      "word": "一人で",
+      "reading": "ひとりで",
+      "meaning": "혼자서",
+      "pos": "부사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1172
+    },
+    {
+      "word": "全部",
+      "reading": "ぜんぶ",
+      "meaning": "전부",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1173
+    },
+    {
+      "word": "しまいました",
+      "reading": "しまいました",
+      "meaning": "버렸습니다 (~해 버렸습니다)",
+      "pos": "동사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1174,
+      "verbGroup": null,
+      "isDictionaryForm": false,
+      "potentialAllowed": false
+    },
+    {
+      "word": "いける",
+      "reading": "いける",
+      "meaning": "할 수 있다, 괜찮다 (갈 수 있다)",
+      "pos": "동사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1175,
+      "verbGroup": 2,
+      "isDictionaryForm": true,
+      "potentialAllowed": false
+    },
+    {
+      "word": "いけない",
+      "reading": "いけない",
+      "meaning": "안 된다",
+      "pos": "い형용사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1176
+    },
+    {
+      "word": "こんな",
+      "reading": "こんな",
+      "meaning": "이런",
+      "pos": "기타",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1177
+    },
+    {
+      "word": "そんな",
+      "reading": "そんな",
+      "meaning": "그런",
+      "pos": "기타",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1178
+    },
+    {
+      "word": "あんな",
+      "reading": "あんな",
+      "meaning": "저런",
+      "pos": "기타",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1179
+    },
+    {
+      "word": "どんな",
+      "reading": "どんな",
+      "meaning": "어떤",
+      "pos": "기타",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-18",
+      "id": 1180
+    },
+    {
+      "word": "鉛筆",
+      "reading": "えんぴつ",
+      "meaning": "연필",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-19",
+      "id": 1181
+    },
+    {
+      "word": "席",
+      "reading": "せき",
+      "meaning": "자리",
+      "pos": "명사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-19",
+      "id": 1182
+    },
+    {
+      "word": "エアコンをつける",
+      "reading": "エアコンをつける",
+      "meaning": "에어컨을 켜다",
+      "pos": "기타",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-19",
+      "id": 1183
+    },
+    {
+      "word": "また",
+      "reading": "また",
+      "meaning": "또, 다시",
+      "pos": "부사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-19",
+      "id": 1184
+    },
+    {
+      "word": "つける",
+      "reading": "つける",
+      "meaning": "(전기기구를) 켜다",
+      "pos": "동사",
+      "step": 2,
+      "chapter": 3,
+      "textbook": "일본어수업",
+      "createdAt": "2026-11-19",
+      "id": 1185,
+      "verbGroup": 2,
       "isDictionaryForm": true,
       "potentialAllowed": true
     }
