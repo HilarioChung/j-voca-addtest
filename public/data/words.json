@@ -12776,7 +12776,7 @@
     {
       "word": "始まる",
       "reading": "はじまる",
-      "meaning": "시작하다",
+      "meaning": "시작하다, 시작되다(자동사)",
       "pos": "동사",
       "step": 2,
       "chapter": 2,
@@ -13481,20 +13481,6 @@
       "id": 1169
     },
     {
-      "word": "切って",
-      "reading": "きって",
-      "meaning": "잘라서",
-      "pos": "동사",
-      "step": 2,
-      "chapter": 3,
-      "textbook": "일본어수업",
-      "createdAt": "2026-11-18",
-      "id": 1170,
-      "verbGroup": null,
-      "isDictionaryForm": false,
-      "potentialAllowed": false
-    },
-    {
       "word": "美味しく",
       "reading": "おいしく",
       "meaning": "맛있게",
@@ -13526,20 +13512,6 @@
       "textbook": "일본어수업",
       "createdAt": "2026-11-18",
       "id": 1173
-    },
-    {
-      "word": "しまいました",
-      "reading": "しまいました",
-      "meaning": "버렸습니다 (~해 버렸습니다)",
-      "pos": "동사",
-      "step": 2,
-      "chapter": 3,
-      "textbook": "일본어수업",
-      "createdAt": "2026-11-18",
-      "id": 1174,
-      "verbGroup": null,
-      "isDictionaryForm": false,
-      "potentialAllowed": false
     },
     {
       "word": "いける",

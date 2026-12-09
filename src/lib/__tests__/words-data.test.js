@@ -41,14 +41,14 @@ describe('public/data/words.json integrity', () => {
     const step1 = data.words.filter(w => w.step === 1);
     const step2 = data.words.filter(w => w.step === 2);
     expect(step1.length).toBeGreaterThan(900);
-    expect(step2.length).toBeGreaterThanOrEqual(192);
+    expect(step2.length).toBeGreaterThanOrEqual(190);
 
     const step2Ch1 = step2.filter(w => w.chapter === 1);
     const step2Ch2 = step2.filter(w => w.chapter === 2);
     const step2Ch3 = step2.filter(w => w.chapter === 3);
     expect(step2Ch1.length).toBeGreaterThanOrEqual(68);
     expect(step2Ch2.length).toBeGreaterThanOrEqual(81);
-    expect(step2Ch3.length).toBeGreaterThanOrEqual(42);
+    expect(step2Ch3.length).toBeGreaterThanOrEqual(40);
   });
 
   it('모든 단어에 필수 필드(word, reading, meaning, pos)가 비어있지 않다', () => {
